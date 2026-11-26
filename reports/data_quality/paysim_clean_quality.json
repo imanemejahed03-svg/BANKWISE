@@ -1,0 +1,9 @@
+{
+    "dataset": "paysim_clean.csv",
+    "validation_date": "2026-11-18T16:44:35.043142",
+    "total_rows": 6362620,
+    "total_columns": 11,
+    "missing_values": 0,
+    "status": "VALID",
+    "errors": []
+}

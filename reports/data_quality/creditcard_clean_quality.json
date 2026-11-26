@@ -1,0 +1,9 @@
+{
+    "dataset": "creditcard_clean.csv",
+    "validation_date": "2026-11-18T16:44:17.329638",
+    "total_rows": 283726,
+    "total_columns": 31,
+    "missing_values": 0,
+    "status": "VALID",
+    "errors": []
+}

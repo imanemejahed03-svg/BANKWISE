@@ -1,0 +1,57 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Data files
+data/raw/*
+data/staging/*
+data/processed/*
+data/gold/*
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/processed/.gitkeep
+!data/gold/.gitkeep
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Generated and operational data
+data/bronze/*
+data/silver/*
+data/rejected/*
+data/incoming/*
+
+
+# Backups and temporary files
+backups/
+*.bak
+.bankwise_incoming.lock
+temp_imports.txt
+
+
+# Python backup copies
+*_backup*.py
+*_before*.py
+

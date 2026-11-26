@@ -1,0 +1,199 @@
+﻿
+============================================================
+02_paysim_exploration.ipynb | Total cells: 121
+============================================================
+3. Chargement du dataset PaySim
+5. Exploration initiale des donnÚes
+7. VÚrification de la qualitÚ des donnÚes
+9. Analyse des variables et de leurs types
+11. Analyse statistique des transactions
+13. Analyse de la rÚpartition des types de transactions
+15. Analyse de la distribution des transactions frauduleuses
+18. Analyse des fraudes selon le type de transaction
+20. Analyse des montants des transactions
+22. Comparaison des montants entre transactions frauduleuses et normales
+24. Analyse de l'Úvolution des transactions dans le temps
+26. Analyse des soldes avant et aprÞs transaction
+28. SynthÞse des principaux rÚsultats de l'analyse exploratoire
+
+Cette section prÚsente les principales observations issues de
+l'analyse des transactions PaySim :
+
+- RÚpartition des types de transactions.
+29. PrÚparation du nettoyage des donnÚes
+31. Traitement des valeurs manquantes
+33. DÚtection et suppression des doublons
+35. VÚrification de la cohÚrence des montants et des soldes
+37. VÚrification des variables catÚgorielles
+39. VÚrification de la cohÚrence des variables numÚriques
+41. Analyse des transactions avec un montant nul
+43. Analyse des transactions signalÚes
+45. RÚpartition des transactions signalÚes par type
+47. VÚrification du caractÞre frauduleux des transactions signalÚes
+49. SÚlection des colonnes finales
+51. Export du dataset nettoyÚ
+53. VÚrification du dataset exportÚ
+55. Chargement des donnÚes nettoyÚes
+57. CrÚation de X et y
+59. SÚparation Train / Test
+61. PrÚparation des variables
+63. appliquer le prÚprocesseur
+65. vÚrifier la transformation
+67. Identifier le problÞme
+69. prÚparation du Random Forest
+71. entra¯nement du Random Forest
+73. prÚdictions
+75. optimisation du seuil de classification
+77. confirmer le seuil de 0.70
+79. optimisation du seuil sur Validation
+81. ╔valuation finale sur le jeu de test
+83. Feature Importance
+85. sauvegarder le modÞle
+88. Importer et vÚrifier XGBoost
+90. Calculer le poids des classes
+92. CrÚation du modÞle XGBoost
+94. Entra¯nement
+96. PrÚdictions sur la validation
+98. Optimisation du seuil
+100. Affiner le seuil
+102. DerniÞre vÚrification du seuil
+104. Enregistrer le seuil sÚlectionnÚ
+106. ╔valuation finale sur la validation
+108. ROC-AUC et PR-AUC
+110. Sauvegarder les rÚsultats XGBoost
+112. comparaison Random Forest vs XGBoost
+113. Sauvegarde du modÞle XGBoost
+115. VÚrifier les fichiers sauvegardÚs
+117. PrÚdictions sur le jeu de test
+120. ╔valuation finale XGBoost
+
+============================================================
+03_credit_card_fraud.ipynb | Total cells: 126
+============================================================
+2. Chargement du dataset
+4. Aperþu des donnÚes
+6. Informations gÚnÚrales sur le dataset
+8. VÚrification des colonnes
+10. Statistiques descriptives
+12. Analyse des valeurs manquantes
+14. DÚtection des doublons
+16. RÚpartition des transactions normales et frauduleuses
+18. Nombre de transactions frauduleuses
+20. Analyse des doublons par classe
+
+Cette Útape permet d'identifier la rÚpartition des transactions
+dupliquÚes entre les transactions normales et frauduleuses.
+
+L'objectif est de comprendre l'impact des 
+22. Examen des transactions dupliquÚes
+24. Suppression des doublons
+
+Cette Útape consiste Ó supprimer les transactions
+strictement identiques en conservant leur premiÞre occurrence.
+
+Le dataset original df_credit reste inchangÚ.
+Le rÚsultat se
+26. VÚrification des classes aprÞs nettoyage
+28. Statistiques descriptives gÚnÚrales
+30. Analyse statistique des montants
+32. Comparaison des montants selon la classe
+34. Analyse statistique du temps
+36. ### Conclusion de l'analyse statistique descriptive
+
+L'analyse statistique descriptive a permis de mieux comprendre les caractÚristiques du dataset Credit Card Fraud Detection.
+
+Les principaux rÚsulta
+37. visualisation des donnÚes
+38. RÚpartition des transactions normales et frauduleuses
+40. RÚpartition des transactions en pourcentage
+42. Distribution des montants des transactions
+44. Comparaison des montants selon la classe
+46. Distribution temporelle des transactions
+48. Comparaison temporelle des transactions selon la classe
+50. Analyse de la matrice de corrÚlation
+52. VÚrification finale de la qualitÚ des donnÚes
+54. Exportation du dataset nettoyÚ
+57. Charger le fichier nettoyÚ
+60. SÚparation des variables X et y
+62. Train/Test Split (80/20)
+68. Entra¯ner le modÞle
+70. Faire les prÚdictions
+72. ╔valuer le modÞle
+74. Nous allons maintenant entra¯ner un deuxiÞme modÞle pour comparer ses performances avec Logistic Regression.
+76. PrÚdictions
+78. ╔valuation
+80. XGBoost
+Nous allons tester un troisiÞme modÞle : XGBoost.
+82. Entra¯nement
+84. PrÚdictions
+86. ╔valuation
+88. Tester SMOTE
+Nous allons maintenant voir si SMOTE peut amÚliorer la dÚtection des fraudes.
+90. Entra¯ner Logistic Regression avec SMOTE
+Pour commencer, nous allons reprendre Logistic Regression, mais cette fois sans class_weight="balanced" puisque SMOTE a dÚjÓ ÚquilibrÚ les classes.
+91. Entra¯nement
+93. PrÚdictions
+95. ╔valuation
+97. Entra¯nement du Random Forest avec SMOTE
+99. PrÚdictions sur les donnÚes de test
+101. ╔valuation du Random Forest avec SMOTE
+103. Enregistrer les rÚsultats
+Avant de poursuivre, conservons les rÚsultats pour notre comparaison finale.
+106. Appliquer le nouveau seuil
+108. Visualisation de la matrice de confusion
+110. ableau comparatif des modÞles
+Nous avons testÚ cinq configurations :
+1. Logistic Regression sans SMOTE.
+2. Logistic Regression avec SMOTE.
+3. Random Forest sans SMOTE.
+4. Random Forest avec SMOTE.
+5. 
+113. Analyse de l'importance des variables
+115. Conclusion
+116. ### Analyse de l'importance des variables
+
+L'analyse de l'importance des variables du modÞle Random Forest avec SMOTE montre que V14 est la variable la plus influente, avec une importance de 19,57 %, 
+117. Sauvegarder le modÞle
+118. Nous allons utiliser joblib, une bibliothÞque adaptÚe Ó la sauvegarde des modÞles Scikit-learn.
+120. PrÚparer et sauvegarder le modÞle
+122. VÚrifier que le modÞle peut Ûtre rechargÚ
+124. DerniÞre vÚrification du modÞle sauvegardÚ
+Nous allons vÚrifier qu'il peut rÚellement effectuer des prÚdictions aprÞs son rechargement.
+
+============================================================
+data_cleaning.ipynb | Total cells: 42
+============================================================
+1. Charger le dataset
+3. Identifier les valeurs inconnues
+5. Examiner les valeurs particuliÞres
+7. Examiner les valeurs extrÛmes
+9. PrÚparer une copie
+11. VÚrifier la qualitÚ
+13. Sauvegarder le dataset
+15. VÚrifier le fichier sauvegardÚ
+17. Chargement des donnÚes nettoyÚes û Bank Marketing
+19. VÚrification des donnÚes chargÚes
+21. PrÚparation des donnÚes pour le ML
+23. Encodage et standardisation
+25. Entra¯nement de Logistic Regression
+27. ╔valuation de Logistic Regression
+29. Entra¯nement de Random Forest
+31. ╔valuation de Random Forest
+33. Optimisation du seuil (Threshold Tuning)
+35. GÚnÚrer les nouvelles prÚdictions
+37. ╔valuation finale du modÞle optimisÚ
+39. Sauvegarde du modÞle
+41. VÚrification du rechargement
+
+============================================================
+visualisation.ipynb | Total cells: 19
+============================================================
+2. Charger les donnÚes
+4. RÚpartition des souscriptions
+6. Souscriptions selon la profession
+8. Souscriptions selon l'Úducation
+10. Souscriptions selon la situation familiale
+12. Calculer le taux de souscription par profession
+14. Calculer le taux de souscription par niveau d'Útudes
+16. Calculer le taux de souscription par situation familiale
+18. Visualiser les taux de conversion

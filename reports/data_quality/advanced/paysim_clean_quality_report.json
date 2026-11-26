@@ -1,0 +1,162 @@
+{
+    "dataset": "paysim_clean.csv",
+    "analysis_date": "2026-11-21T14:10:24.407604",
+    "status": "VALID",
+    "total_rows": 6362620,
+    "total_columns": 11,
+    "duplicate_rows": 0,
+    "missing_values": {
+        "total": 0,
+        "by_column": {
+            "step": 0,
+            "type": 0,
+            "amount": 0,
+            "nameOrig": 0,
+            "oldbalanceOrg": 0,
+            "newbalanceOrig": 0,
+            "nameDest": 0,
+            "oldbalanceDest": 0,
+            "newbalanceDest": 0,
+            "isFraud": 0,
+            "isFlaggedFraud": 0
+        }
+    },
+    "numeric_errors": {
+        "step": 0,
+        "amount": 0,
+        "oldbalanceOrg": 0,
+        "newbalanceOrig": 0,
+        "oldbalanceDest": 0,
+        "newbalanceDest": 0,
+        "isFraud": 0,
+        "isFlaggedFraud": 0
+    },
+    "business_violations": {
+        "total": 0,
+        "details": {
+            "step_invalide": 0,
+            "amount_negative": 0,
+            "oldbalanceOrg_negative": 0,
+            "newbalanceOrig_negative": 0,
+            "oldbalanceDest_negative": 0,
+            "newbalanceDest_negative": 0,
+            "isFraud_invalide": 0,
+            "isFlaggedFraud_invalide": 0,
+            "type_invalide": 0
+        }
+    },
+    "descriptive_statistics": {
+        "step": {
+            "count": 6362620,
+            "mean": 243.3972,
+            "std": 142.332,
+            "min": 1.0,
+            "max": 743.0
+        },
+        "amount": {
+            "count": 6362620,
+            "mean": 179861.9035,
+            "std": 603858.184,
+            "min": 0.0,
+            "max": 92445516.64
+        },
+        "oldbalanceOrg": {
+            "count": 6362620,
+            "mean": 833883.1041,
+            "std": 2888242.4461,
+            "min": 0.0,
+            "max": 59585040.37
+        },
+        "newbalanceOrig": {
+            "count": 6362620,
+            "mean": 855113.6686,
+            "std": 2924048.2732,
+            "min": 0.0,
+            "max": 49585040.37
+        },
+        "oldbalanceDest": {
+            "count": 6362620,
+            "mean": 1100701.6665,
+            "std": 3399179.8459,
+            "min": 0.0,
+            "max": 356015889.35
+        },
+        "newbalanceDest": {
+            "count": 6362620,
+            "mean": 1224996.3982,
+            "std": 3674128.6534,
+            "min": 0.0,
+            "max": 356179278.92
+        },
+        "isFraud": {
+            "count": 6362620,
+            "mean": 0.0013,
+            "std": 0.0359,
+            "min": 0.0,
+            "max": 1.0
+        },
+        "isFlaggedFraud": {
+            "count": 6362620,
+            "mean": 0.0,
+            "std": 0.0016,
+            "min": 0.0,
+            "max": 1.0
+        }
+    },
+    "iqr_analysis": {
+        "method": "1.5 * IQR",
+        "sampling_per_chunk": 2000,
+        "thresholds": {
+            "amount": {
+                "Q1": 13434.0825,
+                "Q3": 208937.28,
+                "IQR": 195503.1975,
+                "lower_bound": -279820.7137,
+                "upper_bound": 502192.0763
+            },
+            "oldbalanceOrg": {
+                "Q1": 0.0,
+                "Q3": 106675.25,
+                "IQR": 106675.25,
+                "lower_bound": -160012.875,
+                "upper_bound": 266688.125
+            },
+            "newbalanceOrig": {
+                "Q1": 0.0,
+                "Q3": 142580.8025,
+                "IQR": 142580.8025,
+                "lower_bound": -213871.2037,
+                "upper_bound": 356452.0062
+            },
+            "oldbalanceDest": {
+                "Q1": 0.0,
+                "Q3": 938502.8525,
+                "IQR": 938502.8525,
+                "lower_bound": -1407754.2788,
+                "upper_bound": 2346257.1313
+            },
+            "newbalanceDest": {
+                "Q1": 0.0,
+                "Q3": 1101326.2725,
+                "IQR": 1101326.2725,
+                "lower_bound": -1651989.4087,
+                "upper_bound": 2753315.6812
+            }
+        },
+        "excluded_columns": [
+            "step",
+            "isFraud",
+            "isFlaggedFraud"
+        ],
+        "excluded_values": {},
+        "outlier_counts": {
+            "amount": 337487,
+            "oldbalanceOrg": 1114838,
+            "newbalanceOrig": 1059340,
+            "oldbalanceDest": 789737,
+            "newbalanceDest": 745815
+        },
+        "total_outliers": 4047217,
+        "interpretation": "Les outliers sont des anomalies statistiques potentielles et ne representent pas automatiquement des erreurs de donnees."
+    }
+}

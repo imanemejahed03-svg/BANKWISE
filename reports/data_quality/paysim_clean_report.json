@@ -1,0 +1,24 @@
+{
+    "dataset": "paysim_clean.csv",
+    "validation_date": "2026-11-21T14:36:32.885216",
+    "status": "VALID",
+    "separator": ",",
+    "number_of_columns": 11,
+    "number_of_rows": 6362620,
+    "chunk_size": 100000,
+    "missing_values": 0,
+    "missing_values_by_column": {
+        "step": 0,
+        "type": 0,
+        "amount": 0,
+        "nameOrig": 0,
+        "oldbalanceOrg": 0,
+        "newbalanceOrig": 0,
+        "nameDest": 0,
+        "oldbalanceDest": 0,
+        "newbalanceDest": 0,
+        "isFraud": 0,
+        "isFlaggedFraud": 0
+    },
+    "errors": []
+}

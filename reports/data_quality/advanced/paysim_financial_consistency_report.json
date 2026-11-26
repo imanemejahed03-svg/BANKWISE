@@ -1,0 +1,143 @@
+{
+    "dataset": "paysim_clean.csv",
+    "analysis_date": "2026-11-21T14:30:41.336955",
+    "total_rows_analyzed": 6362620,
+    "tolerance": 0.01,
+    "methodology": {
+        "origin_balance": "CASH_IN : oldbalanceOrg + amount. Other types : oldbalanceOrg - amount.",
+        "destination_balance": "CASH_OUT et TRANSFER : oldbalanceDest + amount.",
+        "warning": "Les différences sont des écarts à examiner, pas automatiquement des erreurs. Les comptes marchands et les règles propres à PaySim peuvent expliquer certains écarts."
+    },
+    "results_by_type_and_fraud": {
+        "CASH_IN_fraud_0": {
+            "transaction_type": "CASH_IN",
+            "isFraud": 0,
+            "total_transactions": 1399284,
+            "origin_balance_checked": 1399284,
+            "origin_balance_mismatch": 101096,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": 7.2248,
+            "origin_mean_absolute_difference": 5.0397,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "CASH_IN_fraud_1": {
+            "transaction_type": "CASH_IN",
+            "isFraud": 1,
+            "total_transactions": 0,
+            "origin_balance_checked": 0,
+            "origin_balance_mismatch": 0,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": null,
+            "origin_mean_absolute_difference": null,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "CASH_OUT_fraud_0": {
+            "transaction_type": "CASH_OUT",
+            "isFraud": 0,
+            "total_transactions": 2233384,
+            "origin_balance_checked": 2233384,
+            "origin_balance_mismatch": 1991245,
+            "destination_balance_checked": 2233384,
+            "destination_balance_mismatch": 506881,
+            "origin_mismatch_rate": 89.1582,
+            "origin_mean_absolute_difference": 147994.1928,
+            "destination_mismatch_rate": 22.6956,
+            "destination_mean_absolute_difference": 30313.2674
+        },
+        "CASH_OUT_fraud_1": {
+            "transaction_type": "CASH_OUT",
+            "isFraud": 1,
+            "total_transactions": 4116,
+            "origin_balance_checked": 4116,
+            "origin_balance_mismatch": 24,
+            "destination_balance_checked": 4116,
+            "destination_balance_mismatch": 545,
+            "origin_mismatch_rate": 0.5831,
+            "origin_mean_absolute_difference": 1306.1252,
+            "destination_mismatch_rate": 13.241,
+            "destination_mean_absolute_difference": 13965.0418
+        },
+        "DEBIT_fraud_0": {
+            "transaction_type": "DEBIT",
+            "isFraud": 0,
+            "total_transactions": 41432,
+            "origin_balance_checked": 41432,
+            "origin_balance_mismatch": 12462,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": 30.0782,
+            "origin_mean_absolute_difference": 1997.9804,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "DEBIT_fraud_1": {
+            "transaction_type": "DEBIT",
+            "isFraud": 1,
+            "total_transactions": 0,
+            "origin_balance_checked": 0,
+            "origin_balance_mismatch": 0,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": null,
+            "origin_mean_absolute_difference": null,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "PAYMENT_fraud_0": {
+            "transaction_type": "PAYMENT",
+            "isFraud": 0,
+            "total_transactions": 2151495,
+            "origin_balance_checked": 2151495,
+            "origin_balance_mismatch": 1165894,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": 54.1899,
+            "origin_mean_absolute_difference": 6678.6685,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "PAYMENT_fraud_1": {
+            "transaction_type": "PAYMENT",
+            "isFraud": 1,
+            "total_transactions": 0,
+            "origin_balance_checked": 0,
+            "origin_balance_mismatch": 0,
+            "destination_balance_checked": 0,
+            "destination_balance_mismatch": 0,
+            "origin_mismatch_rate": null,
+            "origin_mean_absolute_difference": null,
+            "destination_mismatch_rate": null,
+            "destination_mean_absolute_difference": null
+        },
+        "TRANSFER_fraud_0": {
+            "transaction_type": "TRANSFER",
+            "isFraud": 0,
+            "total_transactions": 528812,
+            "origin_balance_checked": 528812,
+            "origin_balance_mismatch": 508761,
+            "destination_balance_checked": 528812,
+            "destination_balance_mismatch": 116716,
+            "origin_mismatch_rate": 96.2083,
+            "origin_mean_absolute_difference": 873050.6225,
+            "destination_mismatch_rate": 22.0714,
+            "destination_mean_absolute_difference": 103385.4493
+        },
+        "TRANSFER_fraud_1": {
+            "transaction_type": "TRANSFER",
+            "isFraud": 1,
+            "total_transactions": 4097,
+            "origin_balance_checked": 4097,
+            "origin_balance_mismatch": 21,
+            "destination_balance_checked": 4097,
+            "destination_balance_mismatch": 4095,
+            "origin_mismatch_rate": 0.5126,
+            "origin_mean_absolute_difference": 20122.0542,
+            "destination_mismatch_rate": 99.9512,
+            "destination_mean_absolute_difference": 1479702.9758
+        }
+    }
+}

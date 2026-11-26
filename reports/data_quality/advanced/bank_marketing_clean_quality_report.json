@@ -1,0 +1,168 @@
+{
+    "dataset": "bank_marketing_clean.csv",
+    "analysis_date": "2026-11-21T13:58:46.544150",
+    "status": "VALID",
+    "total_rows": 45211,
+    "total_columns": 17,
+    "duplicate_rows": 0,
+    "missing_values": {
+        "total": 0,
+        "by_column": {
+            "age": 0,
+            "job": 0,
+            "marital": 0,
+            "education": 0,
+            "default": 0,
+            "balance": 0,
+            "housing": 0,
+            "loan": 0,
+            "contact": 0,
+            "day": 0,
+            "month": 0,
+            "duration": 0,
+            "campaign": 0,
+            "pdays": 0,
+            "previous": 0,
+            "poutcome": 0,
+            "y": 0
+        }
+    },
+    "numeric_errors": {
+        "age": 0,
+        "balance": 0,
+        "day": 0,
+        "duration": 0,
+        "campaign": 0,
+        "pdays": 0,
+        "previous": 0
+    },
+    "business_violations": {
+        "total": 0,
+        "details": {
+            "age_inferieur_18": 0,
+            "jour_invalide": 0,
+            "duration_negative": 0,
+            "campaign_invalide": 0,
+            "pdays_invalide": 0,
+            "previous_negative": 0,
+            "target_y_invalide": 0
+        }
+    },
+    "descriptive_statistics": {
+        "age": {
+            "count": 45211,
+            "mean": 40.9362,
+            "std": 10.6186,
+            "min": 18.0,
+            "max": 95.0
+        },
+        "balance": {
+            "count": 45211,
+            "mean": 1362.2721,
+            "std": 3044.7322,
+            "min": -8019.0,
+            "max": 102127.0
+        },
+        "day": {
+            "count": 45211,
+            "mean": 15.8064,
+            "std": 8.3224,
+            "min": 1.0,
+            "max": 31.0
+        },
+        "duration": {
+            "count": 45211,
+            "mean": 258.1631,
+            "std": 257.525,
+            "min": 0.0,
+            "max": 4918.0
+        },
+        "campaign": {
+            "count": 45211,
+            "mean": 2.7638,
+            "std": 3.098,
+            "min": 1.0,
+            "max": 63.0
+        },
+        "pdays": {
+            "count": 45211,
+            "mean": 40.1978,
+            "std": 100.1276,
+            "min": -1.0,
+            "max": 871.0
+        },
+        "previous": {
+            "count": 45211,
+            "mean": 0.5803,
+            "std": 2.3034,
+            "min": 0.0,
+            "max": 275.0
+        }
+    },
+    "iqr_analysis": {
+        "method": "1.5 * IQR",
+        "sampling_per_chunk": 2000,
+        "thresholds": {
+            "age": {
+                "Q1": 33.0,
+                "Q3": 49.0,
+                "IQR": 16.0,
+                "lower_bound": 9.0,
+                "upper_bound": 73.0
+            },
+            "balance": {
+                "Q1": 93.0,
+                "Q3": 1423.5,
+                "IQR": 1330.5,
+                "lower_bound": -1902.75,
+                "upper_bound": 3419.25
+            },
+            "day": {
+                "Q1": 9.0,
+                "Q3": 21.0,
+                "IQR": 12.0,
+                "lower_bound": -9.0,
+                "upper_bound": 39.0
+            },
+            "duration": {
+                "Q1": 107.0,
+                "Q3": 326.25,
+                "IQR": 219.25,
+                "lower_bound": -221.875,
+                "upper_bound": 655.125
+            },
+            "campaign": {
+                "Q1": 1.0,
+                "Q3": 3.0,
+                "IQR": 2.0,
+                "lower_bound": -2.0,
+                "upper_bound": 6.0
+            },
+            "pdays": {
+                "Q1": 131.0,
+                "Q3": 325.0,
+                "IQR": 194.0,
+                "lower_bound": -160.0,
+                "upper_bound": 616.0
+            }
+        },
+        "excluded_columns": [
+            "previous"
+        ],
+        "excluded_values": {
+            "pdays": [
+                -1
+            ]
+        },
+        "outlier_counts": {
+            "age": 337,
+            "balance": 4800,
+            "day": 0,
+            "duration": 3102,
+            "campaign": 3064,
+            "pdays": 49
+        },
+        "total_outliers": 11352,
+        "interpretation": "Les outliers sont des anomalies statistiques potentielles et ne representent pas automatiquement des erreurs de donnees."
+    }
+}
